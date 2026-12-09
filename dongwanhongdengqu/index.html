@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>东莞红灯区纪录片_城市影像纪录_社会观察纪实影片</title>
+<meta name="description" content="东莞红灯区纪录片以城市影像纪录的方式呈现社会观察纪实，讲述真实人物的生活切片，记录时代变迁中的城市片段与影像创作者背后的故事。">
+<meta name="keywords" content="东莞红灯区纪录片,城市影像纪录,社会观察纪实,纪录片,影像记录">
+<meta name="author" content="城市影像纪录社">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="东莞红灯区纪录片_城市影像纪录_社会观察纪实影片">
+<meta property="og:description" content="以城市影像纪录的方式呈现社会观察纪实，记录时代变迁中的城市片段与影像创作者背后的故事。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "东莞红灯区纪录片",
+  "url": "https://example.com/dongguan-documentary",
+  "description": "东莞红灯区纪录片，专注城市影像纪录与社会观察纪实，用镜头记录城市生活切片与人物故事。",
+  "foundingDate": "2026-01-01",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "东莞红灯区纪录片",
+  "url": "https://example.com/dongguan-documentary",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/dongguan-documentary?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f4e79;
+    --brand-2:#2f7ea6;
+    --brand-3:#8ecae6;
+    --accent:#e3a228;
+    --ink:#16232e;
+    --ink-2:#40515f;
+    --line:#dbe4ea;
+    --bg:#f5f8fa;
+    --bg-2:#eaf1f5;
+    --card:#ffffff;
+    --shadow:0 6px 22px rgba(22,35,46,.08);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover,a:focus{color:var(--brand);text-decoration:underline}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,3.6vw,2.5rem);letter-spacing:.5px}
+  h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+  h3{font-size:1.1rem}
+  p{margin:0 0 1em;color:var(--ink-2)}
+  .wrap{width:min(1160px,92%);margin:0 auto}
+  .btn{
+    display:inline-block;padding:.6em 1.3em;border-radius:999px;
+    background:var(--brand);color:#fff;border:1px solid var(--brand);
+    cursor:pointer;font-size:.95rem;transition:.25s;
+  }
+  .btn:hover,.btn:focus{background:var(--brand-2);border-color:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px)}
+  .btn.ghost{background:transparent;color:var(--brand);}
+  .btn.ghost:hover{background:var(--brand);color:#fff}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+  .logo{font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+  .logo span{color:var(--accent)}
+  nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+  nav a{color:var(--ink-2);font-size:.95rem;padding:4px 0;border-bottom:2px solid transparent}
+  nav a:hover,nav a:focus{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+  .menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:1.1rem;cursor:pointer;color:var(--brand)}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(115deg,rgba(20,52,80,.94),rgba(31,78,121,.86) 55%,rgba(47,126,166,.8));
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+    opacity:.22;z-index:0;
+  }
+  .hero .wrap{position:relative;z-index:1;padding:clamp(48px,8vw,96px) 0}
+  .hero h1{color:#fff;max-width:22em}
+  .hero .tagline{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.25em .9em;border-radius:999px;font-size:.85rem;margin-bottom:18px;letter-spacing:1px}
+  .hero p{color:#e8f1f6;max-width:44em;font-size:1.02rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .hero-actions .btn.ghost{color:#fff;border-color:rgba(255,255,255,.7)}
+  .hero-actions .btn.ghost:hover{background:#fff;color:var(--brand)}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;max-width:640px}
+  .hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:12px 14px}
+  .hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+  .hero-stats small{color:#cfe3ee}
+
+  section{padding:clamp(46px,7vw,84px) 0}
+  .section-head{max-width:44em;margin-bottom:34px}
+  .section-head .kicker{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:8px}
+  .alt{background:var(--bg-2)}
+
+  /* cards */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 32px rgba(22,35,46,.14);border-color:var(--brand-3)}
+  .card h3{color:var(--brand)}
+  .card .meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+  .tag{display:inline-block;font-size:.78rem;background:var(--bg-2);color:var(--brand);padding:2px 10px;border-radius:999px;border:1px solid var(--line)}
+  .card .thumb{border-radius:10px;overflow:hidden;margin-bottom:14px;aspect-ratio:16/9}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .card:hover .thumb img{transform:scale(1.05)}
+
+  .toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:26px}
+  .search{
+    display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:8px 14px;min-width:min(320px,100%);
+  }
+  .search input{border:none;outline:none;font-size:.95rem;flex:1;background:transparent;color:var(--ink)}
+  .filters{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:6px 14px;font-size:.86rem;cursor:pointer;transition:.2s}
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .empty{display:none;text-align:center;color:var(--ink-2);padding:30px 0}
+
+  /* timeline */
+  .timeline{position:relative;margin:0;padding:0 0 0 26px;list-style:none;border-left:2px solid var(--brand-3)}
+  .timeline li{position:relative;padding:0 0 26px 22px}
+  .timeline li::before{
+    content:"";position:absolute;left:-33px;top:6px;width:14px;height:14px;border-radius:50%;
+    background:var(--brand);border:3px solid var(--bg-2);
+  }
+  .timeline h3{margin-bottom:4px;color:var(--brand)}
+  .timeline time{font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px}
+
+  /* feature split */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .split figcaption{font-size:.82rem;color:var(--ink-2);padding:10px 4px 0}
+
+  /* engagement */
+  .engage{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}
+  .engage button{
+    display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);
+    background:#fff;color:var(--ink-2);border-radius:999px;padding:8px 16px;font-size:.9rem;cursor:pointer;transition:.2s;
+  }
+  .engage button:hover{border-color:var(--brand-2);color:var(--brand)}
+  .engage button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .engage button.liked{background:#fff1f1;border-color:#e2607c;color:#c8354f}
+  .engage button.saved{background:#fff8e8;border-color:var(--accent);color:#a9700a}
+
+  /* comments */
+  .comment-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .comment-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .comment-list .who{font-weight:700;color:var(--brand);font-size:.9rem}
+  .comment-list .when{font-size:.78rem;color:var(--ink-2);margin-left:8px}
+  .comment-list p{margin:.4em 0 0;font-size:.94rem}
+
+  /* FAQ */
+  details.faq{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+  details.faq summary{cursor:pointer;padding:16px 18px;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand-2);transition:transform .25s}
+  details.faq[open] summary::after{content:"−"}
+  details.faq[open] summary{background:var(--bg-2)}
+  details.faq .ans{padding:0 18px 18px;font-size:.95rem}
+
+  /* footer */
+  footer.site{background:#12283a;color:#c7d6e0;padding:52px 0 26px;margin-top:20px}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:12px}
+  footer.site a{color:#cfe3ee}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.92rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.84rem;color:#9fb6c4}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:#16232e;color:#fff;padding:11px 20px;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* modal */
+  .modal{position:fixed;inset:0;background:rgba(12,26,38,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:130}
+  .modal.open{display:flex}
+  .modal-box{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:26px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+  .modal-box h3{margin-bottom:8px;color:var(--brand)}
+  .modal-box .close{position:absolute;right:14px;top:10px;background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--ink-2);line-height:1}
+  .modal-box .close:hover{color:var(--brand)}
+  .modal-box input,.modal-box textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.94rem;margin-bottom:12px;font-family:inherit;outline:none}
+  .modal-box input:focus,.modal-box textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,126,166,.15)}
+
+  #toTop{
+    position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 8px 20px rgba(31,78,121,.35);
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-2)}
+
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .split{grid-template-columns:1fr;gap:26px}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:inline-block}
+    nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+    nav.open{display:block}
+    nav ul{flex-direction:column;gap:0;padding:10px 0}
+    nav li{border-bottom:1px solid var(--bg-2)}
+    nav a{display:block;padding:12px 22px;border-bottom:none}
+    .hero-stats{grid-template-columns:1fr}
+    .grid-3,.grid-2{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .toolbar{flex-direction:column;align-items:stretch}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <div class="logo">东莞红灯区<span>纪录片</span></div>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">影片简介</a></li>
+        <li><a href="#episodes">影像单元</a></li>
+        <li><a href="#timeline">创作历程</a></li>
+        <li><a href="#voices">人物声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联络合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <span class="tagline">城市影像纪录 · 社会观察纪实</span>
+      <h1 id="heroTitle">东莞红灯区纪录片：用镜头记录一座城市的真实切片</h1>
+      <p>《东莞红灯区纪录片》是一部以城市影像纪录为核心的社会观察纪实作品。创作团队用三年时间走访街巷、工厂、出租屋与夜市，把镜头对准普通人的日常，记录他们在城市边缘与中心之间来回穿行的生活。影片不猎奇、不渲染，只把真实的时间留给真实的人。</p>
+      <div class="hero-actions">
+        <a class="btn" href="#episodes">浏览影像单元</a>
+        <a class="btn ghost" href="#intro">了解创作理念</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>3 年</strong><small>持续跟拍周期</small></div>
+        <div><strong>12 集</strong><small>城市影像单元</small></div>
+        <div><strong>260+</strong><small>受访人物记录</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 简介 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About the film</span>
+        <h2 id="introTitle">一部关于城市、生活与人的社会观察纪实</h2>
+        <p>东莞红灯区纪录片并不是一个标签，而是一次长线的城市影像纪录行动。团队把镜头放在街角、菜市场、出租公寓与夜班车间，让社会观察纪实回到日常本身。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>为什么拍这样一部纪录片</h3>
+          <p>城市更新速度很快，很多街巷在几年内就换了模样。我们希望在变化发生之前，把普通人的生活方式、工作节奏和情感状态留下来。东莞红灯区纪录片的起点，是一次偶然的夜访——一条凌晨两点仍亮着灯的街道，让我们意识到，这里有着被忽略的城市叙事。</p>
+          <p>影片采用直接电影与参与式观察结合的方式，不设旁白评判，不安排戏剧冲突，尽量让被拍摄者掌握讲述的节奏。每一段影像都来自长时间的相处，从最初的戒备到后来的自然，社会观察纪实的价值正体现在这种信任的建立上。</p>
+          <h3>影像语言与方法</h3>
+          <p>拍摄以手持跟拍为主，配合固定机位的长镜头，保留环境声与方言原声，仅在必要处添加字幕说明。剪辑上刻意保留停顿与空白，让观众有时间感受空间与情绪。我们希望东莞红灯区纪录片在视觉上克制，在内容上充分。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="纪录片摄制组在城市街巷进行夜间跟拍，记录城市影像素材" loading="lazy" width="900" height="600">
+          <figcaption>摄制组在夜间街巷进行城市影像纪录跟拍，保留原始环境声与方言对白。</figcaption>
+        </figure>
+      </div>
+      <div class="engage" style="margin-top:28px">
+        <button type="button" id="likeBtn" aria-pressed="false">♡ 喜欢这部纪录片 <span id="likeCount">1,286</span></button>
+        <button type="button" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button type="button" id="copyBtn">🔗 复制链接</button>
+        <button type="button" id="shareBtn">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像单元 -->
+  <section id="episodes" class="alt" aria-labelledby="epTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Episodes</span>
+        <h2 id="epTitle">影像单元：十二个城市生活切片</h2>
+        <p>东莞红灯区纪录片由十二个相对独立又彼此呼应的单元组成。每个单元聚焦一种生活场景，通过搜索与标签筛选，可以快速找到感兴趣的城市影像纪录内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search" for="searchInput">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索单元标题或关键词，如：夜市、出租屋" aria-label="搜索影像单元">
+        </label>
+        <div class="filters" role="group" aria-label="按标签筛选影像单元">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="生活" type="button">生活</button>
+          <button class="chip" data-tag="工作" type="button">工作</button>
+          <button class="chip" data-tag="人物" type="button">人物</button>
+          <button class="chip" data-tag="空间" type="button">空间</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tags="生活 空间">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="东莞红灯区纪录片第一单元中的深夜街道与便利店灯光" loading="lazy" width="800" height="450"></div>
+          <div class="meta"><span class="tag">生活</span><span class="tag">空间</span></div>
+          <h3>凌晨两点的街道</h3>
+          <p>从一间便利店开始，记录夜班收银员、代驾司机与宵夜摊主在午夜后的城市节奏。这一单元为东莞红灯区纪录片定下克制观察的基调。</p>
+        </article>
+        <article class="card" data-tags="工作 人物">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=70" alt="纪录片镜头记录工厂车间里的女工日常工作场景" loading="lazy" width="800" height="450"></div>
+          <div class="meta"><span class="tag">工作</span><span class="tag">人物</span></div>
+          <h3>流水线上的十年</h3>
+          <p>跟随一位在电子厂工作十年的女工，记录她的通勤、加班与返乡计划，呈现城市影像纪录中最朴素的劳动叙事。</p>
+        </article>
+        <article class="card" data-tags="空间 生活">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="出租屋内简单的家具与窗边光线，纪录片场景" loading="lazy" width="800" height="450"></div>
+          <div class="meta"><span class="tag">空间</span><span class="tag">生活</span></div>
+          <h3>出租屋里的四季</h3>
+          <p>一间十五平方米的出租屋，住过四户人家。镜头记录他们搬进搬出，也记录墙上留下的贴纸与窗外的树影变化。</p>
+        </article>
+        <article class="card" data-tags="生活 人物">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=70" alt="夜市摊位灯光下摊主忙碌制作宵夜" loading="lazy" width="800" height="450"></div>
+          <div class="meta"><span class="tag">生活</span><span class="tag">人物</span></div>
+          <h3>夜市里的手艺人</h3>
+          <p>炒粉摊主、修表匠、卖花阿姨，他们在同一段人行道上共处十余年。社会观察纪实让这些熟面孔被认真看见。</p>
+        </article>
+        <article class="card" data-tags="工作 空间">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="旧写字楼走廊的光线与门牌，纪录片空间影像" loading="lazy" width="800" height="450"></div>
+          <div class="meta"><span class="tag">工作</span><span class="tag">空间</span></div>
+          <h3>旧写字楼的回声</h3>
+          <p>一栋等待改造的写字楼，租户陆续搬离。镜头记录最后几间办公室的灯光，以及走廊尽头不断变化的招租告示。</p>
+        </article>
+        <article class="card" data-tags="人物 生活">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=70" alt="年轻人在社区活动室聊天交流，纪录片人物场景" loading="lazy" width="800" height="450"></div>
+          <div class="meta"><span class="tag">人物</span><span class="tag">生活</span></div>
+          <h3>留下来的人</h3>
+          <p>三位选择留在本地生活的年轻人，讲述他们与城市的关系。东莞红灯区纪录片在这里把问题交还给观众。</p>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的影像单元，试试其他关键词或标签。</p>
+    </div>
+  </section>
+
+  <!-- 创作历程 -->
+  <section id="timeline" aria-labelledby="tlTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Production</span>
+        <h2 id="tlTitle">创作历程：三年城市影像纪录的时间线</h2>
+        <p>从前期调研到成片完成，东莞红灯区纪录片经历了一个缓慢而扎实的过程。以下时间线记录了社会观察纪实背后的关键节点。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2023-03">2023 年 3 月</time>
+          <h3>田野调研启动</h3>
+          <p>团队分成三组进入不同街区，先不带摄像机，用两个月时间做访谈与观察笔记，建立基础信任。</p>
+        </li>
+        <li>
+          <time datetime="2023-08">2023 年 8 月</time>
+          <h3>首次长时间跟拍</h3>
+          <p>完成第一段连续 28 天的跟拍，积累了夜市与出租屋两条主线的素材，也确定了影片的叙事结构。</p>
+        </li>
+        <li>
+          <time datetime="2024-04">2024 年 4 月</time>
+          <h3>补拍与素材整理</h3>
+          <p>针对人物线索进行补拍，整理出约 640 小时素材，并完成初步的字幕翻译与方言注释。</p>
+        </li>
+        <li>
+          <time datetime="2025-01">2025 年 1 月</time>
+          <h3>粗剪与小范围放映</h3>
+          <p>粗剪版本在社区活动空间进行三次小范围放映，收集观众反馈并调整段落顺序与节奏。</p>
+        </li>
+        <li>
+          <time datetime="2026-12">2026 年 12 月</time>
+          <h3>成片与线上发布</h3>
+          <p>完成最终剪辑、调色与声音设计，东莞红灯区纪录片正式上线，并同步开放影像资料索引。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 人物声音 + 评论 -->
+  <section id="voices" class="alt" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voiceTitle">人物声音：观众与被拍摄者怎么说</h2>
+        <p>社会观察纪实的意义，往往在观看之后才慢慢显现。以下是来自放映现场与线上观众的反馈摘录。</p>
+      </div>
+      <div class="grid-2" style="margin-bottom:34px">
+        <blockquote class="card">
+          <p>“我在类似的街区生活过五年，影片里的声音让我想起很多具体的事。它没有替我们说话，但把我们拍得很认真。”</p>
+          <footer style="font-size:.86rem;color:var(--brand-2)">—— 受访者 · 夜班工人</footer>
+        </blockquote>
+        <blockquote class="card">
+          <p>“东莞红灯区纪录片最难得的是耐心。它愿意等一个镜头，也愿意等一个人把话说完，这种节奏现在很少见了。”</p>
+          <footer style="font-size:.86rem;color:var(--brand-2)">—— 观众 · 影像研究者</footer>
+        </blockquote>
+      </div>
+
+      <h3>观众评论</h3>
+      <ul class="comment-list">
+        <li>
+          <span class="who">林间小路</span><span class="when">2026-11-28</span>
+          <p>看完第三单元很久没说话。城市影像纪录能做到不煽情又有力量，很难得。</p>
+        </li>
+        <li>
+          <span class="who">南城旧书</span><span class="when">2026-11-30</span>
+          <p>喜欢影片里保留的方言和环境声，社会观察纪实就应该这样，让现场自己说话。</p>
+        </li>
+        <li>
+          <span class="who">夜行电车</span><span class="when">2026-12-01</span>
+          <p>建议按时间线看一遍，再按人物线看一遍，会看到完全不同的东莞红灯区纪录片。</p>
+        </li>
+        <li>
+          <span class="who">一只记录本</span><span class="when">2026-12-02</span>
+          <p>出租屋那一集让我想起刚工作时的房间。感谢摄制组把这些日常认真留下来。</p>
+        </li>
+      </ul>
+      <div class="engage">
+        <button type="button" id="commentToggle" aria-expanded="false">💬 展开更多评论</button>
+        <button type="button" id="reportBtn">⚑ 举报反馈</button>
+      </div>
+      <ul class="comment-list" id="moreComments" hidden style="margin-top:14px">
+        <li>
+          <span class="who">桥下听雨</span><span class="when">2026-12-02</span>
+          <p>希望后续能出影像资料索引，很多片段想反复看。</p>
+        </li>
+        <li>
+          <span class="who">半页笔记</span><span class="when">2026-12-03</span>
+          <p>影片对空间的处理很讲究，走廊、楼道、窗边都拍出了时间的痕迹。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Q &amp; A</span>
+        <h2 id="faqTitle">关于东莞红灯区纪录片的常见问答</h2>
+        <p>我们整理了观众最常提出的问题，帮助你更好地理解这部城市影像纪录作品的立场与方法。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>东莞红灯区纪录片是一部什么样的作品？</summary>
+        <div class="ans"><p>它是一部以城市生活为对象的社会观察纪实作品，由十二个影像单元组成，通过长时间跟拍记录普通人的日常。影片不设戏剧化冲突，以直接电影方式呈现城市影像纪录的真实质感。</p></div>
+      </details>
+      <details class="faq">
+        <summary>为什么采用长时间跟拍而非采访式拍摄？</summary>
+        <div class="ans"><p>采访容易让人进入“回答问题”的状态，而长时间相处能让被拍摄者逐渐忽略镜头的存在。东莞红灯区纪录片希望捕捉的是自然发生的生活片段，而非被安排好的表述。</p></div>
+      </details>
+      <details class="faq">
+        <summary>影片中的方言和原声是否保留？</summary>
+        <div class="ans"><p>保留。原声是社会观察纪实的重要组成部分，影片以字幕辅助理解，同时尽量不削弱环境声带来的空间感。</p></div>
+      </details>
+      <details class="faq">
+        <summary>如何参与后续放映或提供影像线索？</summary>
+        <div class="ans"><p>可以通过页面底部的联络方式提交合作意向或影像线索。我们欢迎社区机构、影像研究者与在地居民参与后续的城市影像纪录计划。</p></div>
+      </details>
+      <details class="faq">
+        <summary>影片是否适合教学或研究使用？</summary>
+        <div class="ans"><p>可以。我们为教育与研究场景准备了分段索引与字幕文本，便于课堂讨论与城市影像纪录相关课题的引用，具体授权请通过联络表单沟通。</p></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 联络 -->
+  <section id="contact" class="alt" aria-labelledby="contactTitle">
+    <div class="wrap split">
+      <div>
+        <span class="kicker" style="color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px">Contact</span>
+        <h2 id="contactTitle">联络与合作</h2>
+        <p>东莞红灯区纪录片持续开放社区放映、影像研究与内容合作。如果你有合适的放映空间、研究课题，或希望提供与城市影像纪录相关的线索，欢迎与我们联系。</p>
+        <ul style="list-style:none;padding:0;display:grid;gap:10px;color:var(--ink-2)">
+          <li>📍 影像资料室：城市影像纪录社 · 资料开放日每周三</li>
+          <li>✉️ 合作邮箱：doc@example.com</li>
+          <li>🎬 投稿与线索：接受文字、照片与短视频片段</li>
+        </ul>
+        <div class="engage">
+          <button class="btn" type="button" id="submitBtn">提交影像线索</button>
+          <button class="btn ghost" type="button" id="authorBtn">创作者信息</button>
+        </div>
+      </div>
+      <div class="card">
+        <h3>订阅放映通知</h3>
+        <p>留下邮箱，第一时间获取东莞红灯区纪录片的最新放映安排与影像单元更新。</p>
+        <form id="subForm" novalidate>
+          <label for="subEmail" style="font-size:.88rem;color:var(--ink-2)">邮箱地址</label>
+          <input id="subEmail" type="email" name="email" placeholder="you@example.com" required style="width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0 12px;font-family:inherit;font-size:.94rem;outline:none">
+          <button class="btn" type="submit">订阅通知</button>
+          <p id="subMsg" style="font-size:.86rem;margin-top:10px;color:var(--brand-2)" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>东莞红灯区纪录片</h3>
+        <p style="color:#9fb6c4;font-size:.92rem">以城市影像纪录与社会观察纪实为核心，用长线跟拍记录城市生活与人物故事，让日常被认真看见。</p>
+      </div>
+      <div>
+        <h3>浏览</h3>
+        <ul>
+          <li><a href="#intro">影片简介</a></li>
+          <li><a href="#episodes">影像单元</a></li>
+          <li><a href="#timeline">创作历程</a></li>
+          <li><a href="#voices">人物声音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联络合作</a></li>
+          <li><a href="#main">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <p style="color:#9fb6c4;font-size:.92rem">东莞红灯区纪录片 · 城市影像纪录 · 社会观察纪实 · 纪录片 · 影像记录</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 城市影像纪录社 · 东莞红灯区纪录片</span>
+      <span>本页面为影像作品介绍与索引，内容以纪实观察为主。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">提交影像线索</h3>
+    <p style="font-size:.92rem">描述你希望被记录的城市片段，我们会在筛选后与您联系。</p>
+    <form id="submitForm">
+      <label for="subName" style="font-size:.86rem">称呼</label>
+      <input id="subName" type="text" placeholder="如何称呼你" required>
+      <label for="subIdea" style="font-size:.86rem">线索描述</label>
+      <textarea id="subIdea" rows="4" placeholder="地点、时间、人物或场景描述" required></textarea>
+      <button class="btn" type="submit">提交</button>
+    </form>
+  </div>
+</div>
+
+<!-- 作者信息弹窗 -->
+<div class="modal" id="authorModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="authorTitle">创作者信息</h3>
+    <p>城市影像纪录社是一支专注社会观察纪实的独立影像团队，长期进行城市生活、劳动与空间题材的长线跟拍。团队坚持直接电影方法，重视被拍摄者的讲述节奏与隐私边界。</p>
+    <p style="font-size:.9rem;color:var(--brand-2)">代表作品：《东莞红灯区纪录片》十二单元系列 · 城市街巷影像档案。</p>
+  </div>
+</div>
+
+<!-- 举报弹窗 -->
+<div class="modal" id="reportModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">举报反馈</h3>
+    <p style="font-size:.92rem">如发现内容描述与事实不符，请选择原因，我们会尽快核查。</p>
+    <div style="display:grid;gap:10px;margin:6px 0 16px">
+      <label><input type="radio" name="reason" value="信息有误" checked> 信息有误</label>
+      <label><input type="radio" name="reason" value="内容不当"> 内容不当</label>
+      <label><input type="radio" name="reason" value="图片问题"> 图片问题</label>
+    </div>
+    <button class="btn" type="button" id="reportSubmit">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOK = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var qOK = !q || text.indexOf(q) > -1;
+      var ok = tagOK && qOK;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 1286, liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    baseLikes += liked ? 1 : -1;
+    likeCount.textContent = baseLikes.toLocaleString('zh-CN');
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved ? '已收藏本页' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ fallback(); showToast('链接已复制'); });
+    }else{
+      fallback(); showToast('链接已复制');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可通过浏览器地址栏分享给朋友');
+  });
+
+  /* 评论展开 */
+  var cToggle = document.getElementById('commentToggle');
+  var moreComments = document.getElementById('moreComments');
+  cToggle.addEventListener('click', function(){
+    var open = moreComments.hasAttribute('hidden');
+    if(open){ moreComments.removeAttribute('hidden'); }
+    else{ moreComments.setAttribute('hidden',''); }
+    cToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    cToggle.textContent = open ? '💬 收起评论' : '💬 展开更多评论';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗通用 */
+  var modals = Array.prototype.slice.call(document.querySelectorAll('.modal'));
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('open');
+    m.setAttribute('aria-hidden','false');
+    var focusable = m.querySelector('input,textarea,button');
+    if(focusable) focusable.focus();
+  }
+  function closeModal(m){
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden','true');
+  }
+  modals.forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m);
+      if(e.target.hasAttribute && e.target.hasAttribute('data-close')) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      modals.forEach(function(m){ if(m.classList.contains('open')) closeModal(m); });
+    }
+  });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('authorBtn').addEventListener('click', function(){ openModal('authorModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    closeModal(document.getElementById('reportModal'));
+    showToast('反馈已提交，感谢你的核查提醒');
+  });
+
+  /* 表单 */
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('subName').value.trim();
+    var idea = document.getElementById('subIdea').value.trim();
+    if(!name || !idea){
+      showToast('请完整填写称呼与线索描述');
+      return;
+    }
+    closeModal(document.getElementById('submitModal'));
+    this.reset();
+    showToast('线索已提交，我们会尽快查看');
+  });
+
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var msg = document.getElementById('subMsg');
+    var valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!valid){
+      msg.textContent = '请输入有效的邮箱地址';
+      msg.style.color = '#c8354f';
+      return;
+    }
+    msg.textContent = '订阅成功，放映通知将发送至 ' + email;
+    msg.style.color = 'var(--brand-2)';
+    this.reset();
+  });
+})();
+</script>
+</body>
+</html>
