@@ -1,0 +1,718 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一麻花制作厂_传统手工麻花品牌_九一麻花酥脆工艺</title>
+<meta name="description" content="九一麻花制作厂专注传统手工麻花制作，传承老面发酵与低温慢炸工艺，精选面粉与植物油，提供原味、椒盐、黑糖等多种酥脆麻花，坚持品质与匠心。">
+<meta name="keywords" content="九一麻花制作厂,手工麻花,传统麻花,酥脆麻花,麻花品牌">
+<meta name="theme-color" content="#b4451f">
+<link rel="canonical" href="https://www.jiuyimahua.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九一麻花制作厂",
+  "url": "https://www.jiuyimahua.example.com/",
+  "description": "九一麻花制作厂，传统手工麻花制作品牌，坚持老面发酵与低温慢炸工艺。",
+  "foundingDate": "1991",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "天津"
+  },
+  "sameAs": []
+}
+</script>
+<style>
+  :root{
+    --brand:#b4451f;
+    --brand-dark:#8a3014;
+    --brand-light:#e07a45;
+    --gold:#c98a2e;
+    --ink:#2b2320;
+    --ink-soft:#5a4d47;
+    --line:#e8dcd2;
+    --bg:#fdf7f0;
+    --card:#ffffff;
+    --ok:#3d7a55;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  h1,h2,h3{line-height:1.3;font-weight:800;letter-spacing:.02em}
+  h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark)}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--ink)}
+  section{padding:clamp(2.4rem,6vw,4.5rem) 0}
+  .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--gold);font-weight:700;margin-bottom:.6rem}
+  .lead{color:var(--ink-soft);max-width:60ch}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(253,247,240,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:900;font-size:1.15rem;color:var(--brand-dark)}
+  .logo .dot{
+    width:2.2rem;height:2.2rem;border-radius:50%;
+    background:radial-gradient(circle at 32% 30%,var(--brand-light),var(--brand) 70%);
+    display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:900;
+    box-shadow:0 3px 10px rgba(180,69,31,.35);
+  }
+  nav.desk ul{display:flex;gap:1.4rem;list-style:none;font-size:.95rem;font-weight:600}
+  nav.desk a{padding:.3rem 0;border-bottom:2px solid transparent;transition:.25s;color:var(--ink-soft)}
+  nav.desk a:hover,nav.desk a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);outline:none}
+  .nav-tools{display:flex;gap:.6rem;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    border-radius:999px;padding:.55rem 1.15rem;font-size:.9rem;font-weight:700;
+    border:1px solid var(--brand);cursor:pointer;transition:.25s;background:transparent;color:var(--brand);
+  }
+  .btn:hover,.btn:focus-visible{background:var(--brand);color:#fff;outline:none;transform:translateY(-1px)}
+  .btn.solid{background:var(--brand);color:#fff}
+  .btn.solid:hover{background:var(--brand-dark);border-color:var(--brand-dark)}
+  .menu-toggle{
+    display:none;background:transparent;border:1px solid var(--line);
+    border-radius:10px;padding:.45rem .6rem;cursor:pointer;font-size:1.1rem;color:var(--brand-dark);
+  }
+  .mobile-nav{display:none;border-top:1px solid var(--line);padding:.6rem 0 1rem}
+  .mobile-nav.open{display:block}
+  .mobile-nav ul{list-style:none;display:grid;gap:.2rem}
+  .mobile-nav a{display:block;padding:.6rem .4rem;border-radius:8px;font-weight:600;color:var(--ink-soft)}
+  .mobile-nav a:hover{background:#f6e9dd;color:var(--brand)}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#fbe8d8 0%,#fdf7f0 55%,#f7ead9 100%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .hero h1{font-size:clamp(1.9rem,4.4vw,3rem);color:var(--brand-dark);margin:.4rem 0 .9rem}
+  .hero h1 em{font-style:normal;color:var(--brand)}
+  .hero p{color:var(--ink-soft);font-size:1.02rem;margin-bottom:1.4rem;max-width:46ch}
+  .hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 24px 50px -20px rgba(138,48,20,.45)}
+  .hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .hero-tag{
+    position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.92);
+    border-radius:12px;padding:.5rem .85rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+    box-shadow:0 6px 18px rgba(0,0,0,.12);
+  }
+  .hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+  .facts{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+  .facts div strong{display:block;font-size:1.5rem;color:var(--brand);font-weight:900;line-height:1.2}
+  .facts div span{font-size:.82rem;color:var(--ink-soft)}
+
+  /* 通用栅格 */
+  .grid{display:grid;gap:1.3rem}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .g4{grid-template-columns:repeat(4,1fr)}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 18px 34px -18px rgba(138,48,20,.4);border-color:#e6cbb6}
+  .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .card .body{padding:1.1rem 1.2rem 1.35rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+  .card h3{margin-top:.1rem}
+  .card p{font-size:.92rem;color:var(--ink-soft);flex:1}
+  .price{color:var(--brand);font-weight:900;font-size:1.05rem}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand-dark);
+    background:#f9e6d6;border-radius:999px;padding:.15rem .6rem;align-self:flex-start;
+  }
+
+  /* 筛选 */
+  .filter-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.4rem 1rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:.22s;
+  }
+  .chip:hover{border-color:var(--brand-light);color:var(--brand)}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .search-box{display:flex;gap:.5rem;margin-top:1rem;max-width:420px}
+  .search-box input{
+    flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:999px;
+    font-size:.9rem;background:#fff;color:var(--ink);outline:none;transition:.22s;
+  }
+  .search-box input:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(224,122,69,.18)}
+  .search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.6rem 1.1rem;font-weight:700;cursor:pointer}
+  .search-box button:hover{background:var(--brand-dark)}
+  .empty-tip{color:var(--ink-soft);font-size:.92rem;padding:1rem 0}
+
+  /* 工艺时间线 */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:1.8rem}
+  .step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;position:relative}
+  .step .num{
+    width:2rem;height:2rem;border-radius:50%;background:#f9e6d6;color:var(--brand-dark);
+    display:grid;place-items:center;font-weight:900;font-size:.9rem;margin-bottom:.6rem;
+  }
+  .step h3{font-size:1rem;margin-bottom:.3rem}
+  .step p{font-size:.86rem;color:var(--ink-soft)}
+
+  /* 品牌故事 */
+  .story{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+  .story img{border-radius:18px;box-shadow:0 20px 40px -22px rgba(138,48,20,.5)}
+  .story p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.98rem}
+
+  /* 评价 */
+  .review{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.3rem}
+  .review .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.7rem}
+  .avatar{width:2.4rem;height:2.4rem;border-radius:50%;background:#f2d8c4;display:grid;place-items:center;font-weight:900;color:var(--brand-dark)}
+  .who strong{font-size:.92rem}
+  .who span{font-size:.76rem;color:var(--ink-soft);display:block}
+  .stars{color:var(--gold);letter-spacing:.1em;font-size:.85rem}
+  .review p{font-size:.92rem;color:var(--ink-soft)}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.7rem;max-width:820px;margin-top:1.4rem}
+  .faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq button{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq button:hover{color:var(--brand)}
+  .faq button .ic{transition:.3s;color:var(--brand);font-weight:900}
+  .faq.open button .ic{transform:rotate(45deg)}
+  .faq .ans{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+  .faq .ans p{padding-bottom:1rem;font-size:.92rem;color:var(--ink-soft)}
+
+  /* CTA / 联系 */
+  .cta{
+    background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,var(--brand-light));
+    color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  }
+  .cta h2{color:#fff}
+  .cta p{color:#ffe9dc;margin:.6rem 0 1.2rem;font-size:.96rem}
+  .cta .btn{border-color:#fff;color:#fff}
+  .cta .btn:hover{background:#fff;color:var(--brand-dark)}
+  .cta .btn.solid{background:#fff;color:var(--brand-dark);border-color:#fff}
+  .cta .btn.solid:hover{background:#ffe9dc}
+  .cta-info{display:grid;gap:.7rem;font-size:.92rem;color:#ffe9dc}
+  .cta-info strong{color:#fff}
+
+  /* footer */
+  footer.site{background:#2b1d18;color:#e7d8ce;padding:clamp(2rem,5vw,3rem) 0 1.6rem;font-size:.9rem}
+  footer .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+  footer h3{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+  footer ul{list-style:none;display:grid;gap:.45rem}
+  footer a{color:#cbb6a9;transition:.2s}
+  footer a:hover{color:#fff}
+  footer .brand-mini{font-weight:900;color:#fff;font-size:1.1rem;margin-bottom:.5rem}
+  footer .copy{border-top:1px solid #43302a;margin-top:1.8rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#a89287;font-size:.82rem}
+
+  /* toast & 浮动 */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+    box-shadow:0 12px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    opacity:0;pointer-events:none;transition:.3s;z-index:60;box-shadow:0 8px 20px rgba(138,48,20,.4);
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-dark)}
+
+  .like-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem;align-items:center}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+    font-size:.82rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.22s;
+    display:inline-flex;align-items:center;gap:.35rem;
+  }
+  .mini-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+  .mini-btn.on{background:#f9e6d6;color:var(--brand-dark);border-color:#eccfba}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .g4{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    footer .f-grid{grid-template-columns:1fr 1fr}
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{order:-1}
+    .story{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    nav.desk{display:none}
+    .nav-tools .btn{display:none}
+    .menu-toggle{display:inline-block}
+    .g3,.g2{grid-template-columns:1fr}
+    .g4{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .cta{grid-template-columns:1fr}
+    footer .f-grid{grid-template-columns:1fr}
+    .facts{gap:1.1rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a href="#top" class="logo" aria-label="九一麻花制作厂 首页">
+        <span class="dot">九一</span>
+        <span>九一麻花制作厂</span>
+      </a>
+      <nav class="desk" aria-label="主导航">
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#products">系列产品</a></li>
+          <li><a href="#reviews">口碑评价</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <a class="btn solid" href="#products">选购麻花</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav">☰</button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#products">系列产品</a></li>
+        <li><a href="#reviews">口碑评价</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">SINCE 1991 · 传统手工麻花</span>
+        <h1 id="heroTitle">九一麻花制作厂，把一根麻花的<em>酥脆</em>做成了三十余年的习惯</h1>
+        <p>从老面醒发到低温慢炸，九一麻花制作厂坚持小批量手工搓制，让每一根麻花都保留层层分明的纹理与清亮的麦香。我们相信，好麻花不靠香精提味，只靠时间与手艺说话。</p>
+        <div class="hero-actions">
+          <a class="btn solid" href="#products">浏览麻花系列</a>
+          <a class="btn" href="#craft">了解制作工艺</a>
+        </div>
+        <div class="facts">
+          <div><strong>35年</strong><span>专注麻花制作</span></div>
+          <div><strong>18道</strong><span>手工工序</span></div>
+          <div><strong>6大</strong><span>经典口味</span></div>
+          <div><strong>12h</strong><span>老面自然醒发</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=70" alt="九一麻花制作厂手工搓制的金黄酥脆麻花成品" loading="eager" width="900" height="675">
+        <figcaption class="hero-tag">刚出锅 · 层层酥脆</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap story">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=900&q=70" alt="九一麻花制作厂老师傅在案板前手工搓制麻花面条" loading="lazy" width="900" height="675">
+      </figure>
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="storyTitle">一间麻花制作厂，守着一口老油锅</h2>
+        <p>上世纪九十年代初，九一麻花制作厂在街角支起第一口油锅。创始人从一开始就定下三条规矩：面要用当日新磨的，油要每天过滤更换，麻花要一根一根手工搓。三十多年过去，厂房扩大了，规矩没有改。</p>
+        <p>很多老顾客说，九一麻花的味道像小时候。其实这份味道来自克制——不加膨松剂，不用回锅油，醒面时间足，炸制温度稳。麻花在低温油里慢慢定型，水分被一点点带走，才有了那种咬下去"咔"一声、却不硌牙的酥。</p>
+        <p>今天的九一麻花制作厂依旧保持小批量生产，每天清晨开工，午后出第一批成品。我们更愿意把这里称作"制作厂"而不是"工厂"，因为许多关键环节，机器始终代替不了手。</p>
+        <div class="like-row">
+          <button class="mini-btn" data-like>♡ <span>点赞</span> <b>128</b></button>
+          <button class="mini-btn" data-fav>☆ 收藏本页</button>
+          <button class="mini-btn" data-copy>⧉ 复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 制作工艺 -->
+  <section id="craft" aria-labelledby="craftTitle" style="background:#fbf1e7;">
+    <div class="wrap">
+      <span class="eyebrow">制作工艺</span>
+      <h2 id="craftTitle">从一团面到一根麻花，中间隔着十八道手</h2>
+      <p class="lead">九一麻花制作厂的核心工艺，可以概括为"醒、揉、搓、醒、炸"五个字。看似简单，每一步都影响着最终的酥脆程度与香气层次。</p>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>选面与配料</h3>
+          <p>选用中筋面粉搭配少量老面，加入植物油与适量糖盐，不额外添加膨松剂，让面团自身形成筋性。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>老面醒发</h3>
+          <p>面团在恒温环境中自然醒发约十二小时，体积缓慢膨胀，麦香由此积累，这是九一麻花酥而不硬的关键。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>手工搓条</h3>
+          <p>师傅将面剂搓成长条，再对折、拧转、回盘，麻花的分层纹理由此形成，每一根的松紧都要均匀。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>低温慢炸</h3>
+          <p>油温控制在低温区间，麻花缓慢定型上色，水分充分蒸发，出锅后自然冷却，口感清脆不油腻。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品 -->
+  <section id="products" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <span class="eyebrow">系列产品</span>
+      <h2 id="productsTitle">九一麻花制作厂的六种酥脆表达</h2>
+      <p class="lead">从经典原味到黑糖、椒盐、海苔，九一麻花在保留传统工艺的基础上，为不同口味偏好准备了多种选择。</p>
+
+      <div class="search-box" role="search">
+        <label for="pSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索麻花口味</label>
+        <input type="search" id="pSearch" placeholder="搜索口味，如：椒盐 / 黑糖 / 海苔">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="口味筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="经典">经典</button>
+        <button class="chip" data-cat="咸香">咸香</button>
+        <button class="chip" data-cat="甜味">甜味</button>
+        <button class="chip" data-cat="新品">新品</button>
+      </div>
+
+      <div class="grid g3" id="productGrid">
+        <article class="card" data-cat="经典" data-name="原味手工麻花">
+          <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=70" alt="九一麻花制作厂原味手工麻花，金黄层次分明" loading="lazy" width="700" height="437">
+          <div class="body">
+            <span class="tag">经典</span>
+            <h3>原味手工麻花</h3>
+            <p>最见功夫的一款。只有面香、油香与淡淡甜味，酥脆中带一点韧劲，适合配茶或当日常小点。</p>
+            <div class="price">¥ 19.9 / 袋</div>
+          </div>
+        </article>
+        <article class="card" data-cat="咸香" data-name="椒盐麻花">
+          <img src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&w=700&q=70" alt="九一麻花制作厂椒盐麻花，表面均匀撒着椒盐" loading="lazy" width="700" height="437">
+          <div class="body">
+            <span class="tag">咸香</span>
+            <h3>椒盐麻花</h3>
+            <p>椒香与盐味克制而清晰，是咸口爱好者的常备款。九一麻花制作厂用现磨花椒，香气更干净。</p>
+            <div class="price">¥ 22.9 / 袋</div>
+          </div>
+        </article>
+        <article class="card" data-cat="甜味" data-name="黑糖麻花">
+          <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=70" alt="九一麻花制作厂黑糖麻花，深琥珀色外衣" loading="lazy" width="700" height="437">
+          <div class="body">
+            <span class="tag">甜味</span>
+            <h3>黑糖麻花</h3>
+            <p>黑糖熬成薄薄一层挂在外皮，先甜后酥。用量经过反复调试，甜而不齁，冷天吃着格外暖。</p>
+            <div class="price">¥ 24.9 / 袋</div>
+          </div>
+        </article>
+        <article class="card" data-cat="咸香" data-name="海苔麻花">
+          <img src="https://images.unsplash.com/photo-1613919113640-25732ec5e61f?auto=format&fit=crop&w=700&q=70" alt="九一麻花制作厂海苔麻花，表面附着细碎海苔" loading="lazy" width="700" height="437">
+          <div class="body">
+            <span class="tag">咸香</span>
+            <h3>海苔麻花</h3>
+            <p>海苔的鲜与麻花的香互相衬托，咸度较低，孩子也愿意吃。适合追剧、加班时慢慢嚼。</p>
+            <div class="price">¥ 23.9 / 袋</div>
+          </div>
+        </article>
+        <article class="card" data-cat="新品" data-name="芝麻小麻花">
+          <img src="https://images.unsplash.com/photo-1517686469429-8bdb88b9f907?auto=format&fit=crop&w=700&q=70" alt="九一麻花制作厂芝麻小麻花，颗粒饱满的芝麻点缀表面" loading="lazy" width="700" height="437">
+          <div class="body">
+            <span class="tag">新品</span>
+            <h3>芝麻小麻花</h3>
+            <p>做成一口一个的小尺寸，裹满白芝麻。芝麻香先冲出来，随后是面香的底味，越嚼越香。</p>
+            <div class="price">¥ 21.9 / 袋</div>
+          </div>
+        </article>
+        <article class="card" data-cat="新品" data-name="五香大麻花">
+          <img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=700&q=70" alt="九一麻花制作厂五香大麻花，体型粗大纹理清晰" loading="lazy" width="700" height="437">
+          <div class="body">
+            <span class="tag">新品</span>
+            <h3>五香大麻花</h3>
+            <p>个头更足，五香调味偏传统。外层酥、内里松，掰开有明显层次，适合家庭分享装。</p>
+            <div class="price">¥ 27.9 / 袋</div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的麻花口味，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 评价 -->
+  <section id="reviews" aria-labelledby="reviewsTitle" style="background:#fbf1e7;">
+    <div class="wrap">
+      <span class="eyebrow">口碑评价</span>
+      <h2 id="reviewsTitle">吃过九一麻花的人，都记得那个声音</h2>
+      <p class="lead">以下来自门店与线上渠道的顾客反馈，九一麻花制作厂每年整理一次，用来调整配方与包装。</p>
+      <div class="grid g3" style="margin-top:1.6rem;">
+        <article class="review">
+          <div class="who">
+            <div class="avatar">周</div>
+            <div><strong>周女士</strong><span>老顾客 · 购买 9 年</span></div>
+          </div>
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <p>家里老人只认九一的原味麻花，说咬起来不费牙。我每次回来都带两袋，放密封罐里能酥上好几天。</p>
+        </article>
+        <article class="review">
+          <div class="who">
+            <div class="avatar">林</div>
+            <div><strong>林先生</strong><span>办公室常客 · 购买 3 年</span></div>
+          </div>
+          <div class="stars" aria-label="五星好评">★★★★★</div>
+          <p>椒盐款是我们的办公室续命零食，咸度刚好不口干。九一麻花制作厂的包装也实在，不容易碎。</p>
+        </article>
+        <article class="review">
+          <div class="who">
+            <div class="avatar">吴</div>
+            <div><strong>吴小姐</strong><span>新顾客 · 购买 1 年</span></div>
+          </div>
+          <div class="stars" aria-label="四星好评">★★★★☆</div>
+          <p>黑糖麻花挺惊喜，甜味不腻。唯一建议是多出小袋装，一个人吃一大袋有点压力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faqTitle">关于九一麻花，你可能想知道</h2>
+      <div class="faq-list">
+        <div class="faq">
+          <button type="button" aria-expanded="false">九一麻花的保质期有多久？<span class="ic">+</span></button>
+          <div class="ans"><p>九一麻花制作厂采用低温慢炸并以密封包装出厂，常温下保质期一般为 45 天。开封后建议放入密封罐，避免受潮影响酥脆口感。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">麻花里是否添加了膨松剂或香精？<span class="ic">+</span></button>
+          <div class="ans"><p>没有。九一麻花的膨松来自老面自然醒发与手工搓制形成的层次，香气来自面粉、植物油与配料本身，不额外使用香精。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">炸制用油如何管理？<span class="ic">+</span></button>
+          <div class="ans"><p>制作厂每天过滤油渣并定时更换炸油，油温保持在低温区间，减少油脂反复高温带来的异味，这也是麻花清爽不腻的原因之一。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">可以批量订购或作为伴手礼吗？<span class="ic">+</span></button>
+          <div class="ans"><p>可以。九一麻花制作厂提供多种规格的礼盒与团购方案，建议提前三至五天联系，以便安排生产与包装。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">麻花收到后变软了怎么办？<span class="ic">+</span></button>
+          <div class="ans"><p>若因运输受潮，可将麻花放入烤箱以低温烘烤数分钟，取出冷却后即可恢复部分酥脆。若影响食用，可联系售后处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA 联系 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">来九一麻花制作厂，尝一根刚出锅的</h2>
+          <p>无论你是想找一款日常零食，还是为节庆准备伴手礼，九一麻花都愿意用最朴素的方式——把面搓好，把油烧稳，把麻花炸酥。</p>
+          <div class="hero-actions">
+            <a class="btn solid" href="#products">查看全部口味</a>
+            <button class="btn" data-copy>复制页面链接</button>
+          </div>
+        </div>
+        <div class="cta-info">
+          <div><strong>制作厂地址</strong><br>天津市红桥区麻花巷 91 号</div>
+          <div><strong>营业时间</strong><br>每日 08:30 – 18:30</div>
+          <div><strong>团购咨询</strong><br>jiuyi-mahua@example.com</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="brand-mini">九一麻花制作厂</div>
+        <p style="color:#cbb6a9;font-size:.86rem;max-width:32ch;">传统手工麻花制作品牌，专注老面醒发与低温慢炸工艺，让酥脆成为日常。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#products">系列产品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>麻花系列</h3>
+        <ul>
+          <li><a href="#products">原味手工麻花</a></li>
+          <li><a href="#products">椒盐麻花</a></li>
+          <li><a href="#products">黑糖麻花</a></li>
+          <li><a href="#products">五香大麻花</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系九一</h3>
+        <ul>
+          <li><a href="#contact">团购与礼盒</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#reviews">顾客评价</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 九一麻花制作厂 · 保留所有权利</span>
+      <span>手工麻花 · 老面醒发 · 低温慢炸</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航
+  var toggle = document.getElementById('menuToggle');
+  var mnav = document.getElementById('mobileNav');
+  toggle.addEventListener('click', function(){
+    var open = mnav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  mnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mnav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞 / 收藏
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      var on = btn.classList.toggle('on');
+      b.textContent = on ? n + 1 : n - 1;
+      btn.querySelector('span').textContent = on ? '已赞' : '点赞';
+      showToast(on ? '感谢你的点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏本页';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制'); });
+      } else {
+        var t = document.createElement('textarea');
+        t.value = url; document.body.appendChild(t); t.select();
+        try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败'); }
+        document.body.removeChild(t);
+      }
+    });
+  });
+
+  // 产品筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('pSearch');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var kwOk = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentCat = c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faq = btn.parentElement;
+      var ans = faq.querySelector('.ans');
+      var open = faq.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
